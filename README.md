@@ -80,7 +80,7 @@ I’d love to hear your feedback! Feel free to share your thoughts.
 
 📧 **Connect with me:**
     
-- **LinkedIn**: [Harshhaa Vardhan Reddy](www.linkedin.com/in/irfan-shaikh-a590772bb)  
+- **LinkedIn**: [Irfan Shaikh ](www.linkedin.com/in/irfan-shaikh-a590772bb)  
 
 ---
 
